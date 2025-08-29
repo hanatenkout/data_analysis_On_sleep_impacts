@@ -49,5 +49,3 @@ Good sleep strengthens health, boosts productivity, reduces stress, and protects
 💼 Interested in Data Science, AI & Finance
 
 🔗 LinkedIn Profile : www.linkedin.com/in/hana-tenkout-8a4776317 
-
-BMI & overall health indicators
